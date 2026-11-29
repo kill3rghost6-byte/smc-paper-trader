@@ -319,8 +319,8 @@
             "active": true,
             "symbol": "DOGEUSDT",
             "direction": "LONG",
-            "position_type": "LIMIT",
-            "filled": false,
+            "position_type": "MARKET",
+            "filled": true,
             "entry_price": 0.057885,
             "sl": 0.057416873039734834,
             "tp1": 0.05858719044039774,
@@ -346,5 +346,5 @@
             "entry_time": "2026-11-29 14:30:00"
         }
     },
-    "last_heartbeat_time": 1795977636.0251064
+    "last_heartbeat_time": 1795978593.3562179
 }
