@@ -318,8 +318,20 @@
             "active": false
         },
         "TRXUSDT": {
-            "active": false
+            "active": true,
+            "symbol": "TRXUSDT",
+            "direction": "SHORT",
+            "position_type": "LIMIT",
+            "filled": false,
+            "entry_price": 0.29918999999999996,
+            "sl": 0.30034190700439684,
+            "tp1": 0.2974621394934046,
+            "tp2": 0.29458237198241244,
+            "initial_sl_price": 0.30034190700439684,
+            "tp1_done": false,
+            "sl_moved_to_be": false,
+            "entry_time": "2026-11-29 10:30:00"
         }
     },
-    "last_heartbeat_time": 1795949708.043123
+    "last_heartbeat_time": 1795950671.9356337
 }
