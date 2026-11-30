@@ -1,5 +1,5 @@
 {
-    "balance": 17458548.787335716,
+    "balance": 18352505.52966114,
     "start_time": "2026-06-27T00:00:00",
     "history_ids": [
         "BTCUSDT_1783206000.0",
@@ -313,7 +313,8 @@
         "DOGEUSDT_1795987262.8791614",
         "DOGEUSDT_1795983300.0",
         "DOGEUSDT_1796034380.8868291",
-        "DOGEUSDT_1796041100.5981102"
+        "DOGEUSDT_1796041100.5981102",
+        "DOGEUSDT_1796026500.0"
     ],
     "positions": {
         "BTCUSDT": {
@@ -338,5 +339,5 @@
             "entry_time": "2026-11-29 14:30:00"
         }
     },
-    "last_heartbeat_time": 1796041102.8530943
+    "last_heartbeat_time": 1796042066.3473577
 }
