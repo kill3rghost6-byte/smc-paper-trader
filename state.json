@@ -327,14 +327,14 @@
             "position_type": "MARKET",
             "filled": true,
             "entry_price": 0.29917000000000005,
-            "sl": 0.30034190700449936,
+            "sl": 0.29917000000000005,
             "tp1": 0.29746213949325084,
             "tp2": 0.2945823719820023,
             "initial_sl_price": 0.30034190700449936,
-            "tp1_done": false,
-            "sl_moved_to_be": false,
+            "tp1_done": true,
+            "sl_moved_to_be": true,
             "entry_time": "2026-11-29 14:30:00"
         }
     },
-    "last_heartbeat_time": 1796012264.1259775
+    "last_heartbeat_time": 1796013228.0920165
 }
