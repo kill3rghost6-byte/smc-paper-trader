@@ -1,5 +1,5 @@
 {
-    "balance": 16528803.585643288,
+    "balance": 17458548.787335716,
     "start_time": "2026-06-27T00:00:00",
     "history_ids": [
         "BTCUSDT_1783206000.0",
@@ -311,26 +311,15 @@
         "DOGEUSDT_1795715100.0",
         "TRXUSDT_1795965149.5475116",
         "DOGEUSDT_1795987262.8791614",
-        "DOGEUSDT_1795983300.0"
+        "DOGEUSDT_1795983300.0",
+        "DOGEUSDT_1796034380.8868291"
     ],
     "positions": {
         "BTCUSDT": {
             "active": false
         },
         "DOGEUSDT": {
-            "active": true,
-            "symbol": "DOGEUSDT",
-            "direction": "LONG",
-            "position_type": "MARKET",
-            "filled": true,
-            "entry_price": 0.057675000000000004,
-            "sl": 0.05732337969728247,
-            "tp1": 0.058202430454076304,
-            "tp2": 0.059081481210870146,
-            "initial_sl_price": 0.05732337969728247,
-            "tp1_done": false,
-            "sl_moved_to_be": false,
-            "entry_time": "2026-11-30 08:00:00"
+            "active": false
         },
         "TRXUSDT": {
             "active": true,
@@ -348,5 +337,5 @@
             "entry_time": "2026-11-29 14:30:00"
         }
     },
-    "last_heartbeat_time": 1796033421.41493
+    "last_heartbeat_time": 1796034383.7805622
 }
