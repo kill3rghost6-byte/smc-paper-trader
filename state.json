@@ -324,11 +324,23 @@
             "active": false
         },
         "DOGEUSDT": {
-            "active": false
+            "active": true,
+            "symbol": "DOGEUSDT",
+            "direction": "LONG",
+            "position_type": "LIMIT",
+            "filled": false,
+            "entry_price": 0.058885,
+            "sl": 0.058383372689004016,
+            "tp1": 0.059637440966493975,
+            "tp2": 0.060891509243983934,
+            "initial_sl_price": 0.058383372689004016,
+            "tp1_done": true,
+            "sl_moved_to_be": false,
+            "entry_time": "2026-11-30 23:00:00"
         },
         "TRXUSDT": {
             "active": false
         }
     },
-    "last_heartbeat_time": 1796079580.935383
+    "last_heartbeat_time": 1796080545.6865406
 }
