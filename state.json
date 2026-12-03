@@ -323,7 +323,19 @@
     ],
     "positions": {
         "BTCUSDT": {
-            "active": false
+            "active": true,
+            "symbol": "BTCUSDT",
+            "direction": "SHORT",
+            "position_type": "LIMIT",
+            "filled": false,
+            "entry_price": 56040.85,
+            "sl": 56753.61459769145,
+            "tp1": 54971.70310346282,
+            "tp2": 53189.7916092342,
+            "initial_sl_price": 56753.61459769145,
+            "tp1_done": false,
+            "sl_moved_to_be": false,
+            "entry_time": "2026-12-03 09:00:00"
         },
         "DOGEUSDT": {
             "active": false
@@ -344,5 +356,5 @@
             "entry_time": "2026-12-01 06:00:00"
         }
     },
-    "last_heartbeat_time": 1796289281.1940336
+    "last_heartbeat_time": 1796290238.744624
 }
