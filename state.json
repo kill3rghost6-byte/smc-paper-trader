@@ -337,12 +337,12 @@
             "position_type": "MARKET",
             "filled": true,
             "entry_price": 42754.649999999994,
-            "sl": 41408.55093134722,
+            "sl": 42754.649999999994,
             "tp1": 44768.298602979165,
             "tp2": 48128.0462746111,
             "initial_sl_price": 41408.55093134722,
-            "tp1_done": false,
-            "sl_moved_to_be": false,
+            "tp1_done": true,
+            "sl_moved_to_be": true,
             "entry_time": "2026-12-05 19:30:00"
         },
         "DOGEUSDT": {
@@ -364,5 +364,5 @@
             "active": false
         }
     },
-    "last_heartbeat_time": 1796550892.5718188
+    "last_heartbeat_time": 1796551852.1339066
 }
