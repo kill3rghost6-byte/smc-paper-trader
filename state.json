@@ -357,17 +357,17 @@
             "active": true,
             "symbol": "TRXUSDT",
             "direction": "LONG",
-            "position_type": "LIMIT",
-            "filled": false,
+            "position_type": "MARKET",
+            "filled": true,
             "entry_price": 0.277625,
-            "sl": 0.27700841554767097,
+            "sl": 0.277625,
             "tp1": 0.27854987667849357,
             "tp2": 0.28009133780931617,
             "initial_sl_price": 0.27700841554767097,
-            "tp1_done": false,
-            "sl_moved_to_be": false,
+            "tp1_done": true,
+            "sl_moved_to_be": true,
             "entry_time": "2026-12-15 11:00:00"
         }
     },
-    "last_heartbeat_time": 1797334708.4008818
+    "last_heartbeat_time": 1797335669.9002876
 }
