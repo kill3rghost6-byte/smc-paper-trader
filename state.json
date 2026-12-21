@@ -1,5 +1,5 @@
 {
-    "balance": 60781309.113008164,
+    "balance": 57742243.65735775,
     "start_time": "2026-06-27T00:00:00",
     "history_ids": [
         "BTCUSDT_1783206000.0",
@@ -336,7 +336,8 @@
         "TRXUSDT_1797338545.9671633",
         "TRXUSDT_1797340466.1813295",
         "TRXUSDT_1797336000.0",
-        "TRXUSDT_1797842629.7810721"
+        "TRXUSDT_1797842629.7810721",
+        "TRXUSDT_1797840000.0"
     ],
     "positions": {
         "BTCUSDT": {
@@ -361,5 +362,5 @@
             "active": false
         }
     },
-    "last_heartbeat_time": 1797842635.884818
+    "last_heartbeat_time": 1797843593.6821594
 }
