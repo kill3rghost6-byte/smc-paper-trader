@@ -357,8 +357,20 @@
             "entry_time": "2026-12-04 22:45:00"
         },
         "TRXUSDT": {
-            "active": false
+            "active": true,
+            "symbol": "TRXUSDT",
+            "direction": "LONG",
+            "position_type": "LIMIT",
+            "filled": false,
+            "entry_price": 0.27974,
+            "sl": 0.27899111886729844,
+            "tp1": 0.2808633216990523,
+            "tp2": 0.2827355245308062,
+            "initial_sl_price": 0.27899111886729844,
+            "tp1_done": true,
+            "sl_moved_to_be": false,
+            "entry_time": "2026-12-21 07:00:00"
         }
     },
-    "last_heartbeat_time": 1797837830.549154
+    "last_heartbeat_time": 1797838792.0000374
 }
