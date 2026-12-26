@@ -340,7 +340,8 @@
         "TRXUSDT_1797840000.0",
         "TRXUSDT_1798121666.1417024",
         "TRXUSDT_1798119000.0",
-        "TRXUSDT_1798222692.633953"
+        "TRXUSDT_1798222692.633953",
+        "TRXUSDT_1798258263.5581548"
     ],
     "positions": {
         "BTCUSDT": {
@@ -362,20 +363,8 @@
             "entry_time": "2026-12-04 22:45:00"
         },
         "TRXUSDT": {
-            "active": true,
-            "symbol": "TRXUSDT",
-            "direction": "LONG",
-            "position_type": "MARKET",
-            "filled": true,
-            "entry_price": 0.2859799999999999,
-            "sl": 0.2859799999999999,
-            "tp1": 0.28663840952439507,
-            "tp2": 0.2877690920650535,
-            "initial_sl_price": 0.2859799999999999,
-            "tp1_done": true,
-            "sl_moved_to_be": true,
-            "entry_time": "2026-12-25 18:00:00"
+            "active": false
         }
     },
-    "last_heartbeat_time": 1798257307.4431171
+    "last_heartbeat_time": 1798258270.7122545
 }
