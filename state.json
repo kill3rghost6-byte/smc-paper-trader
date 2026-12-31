@@ -1,5 +1,5 @@
 {
-    "balance": 67987450.72855839,
+    "balance": 70961901.69793281,
     "start_time": "2026-06-27T00:00:00",
     "history_ids": [
         "BTCUSDT_1783206000.0",
@@ -346,23 +346,12 @@
         "BTCUSDT_1798465123.6271958",
         "BTCUSDT_1798455600.0",
         "BTCUSDT_1798531495.9718518",
-        "BTCUSDT_1798495200.0"
+        "BTCUSDT_1798495200.0",
+        "BTCUSDT_1798735444.801812"
     ],
     "positions": {
         "BTCUSDT": {
-            "active": true,
-            "symbol": "BTCUSDT",
-            "direction": "LONG",
-            "position_type": "MARKET",
-            "filled": true,
-            "entry_price": 49923.15,
-            "sl": 49311.30502495589,
-            "tp1": 50840.91746256617,
-            "tp2": 52370.52990017646,
-            "initial_sl_price": 49311.30502495589,
-            "tp1_done": true,
-            "sl_moved_to_be": false,
-            "entry_time": "2026-12-31 00:00:00"
+            "active": false
         },
         "DOGEUSDT": {
             "active": true,
@@ -383,5 +372,5 @@
             "active": false
         }
     },
-    "last_heartbeat_time": 1798734489.589761
+    "last_heartbeat_time": 1798735448.6439617
 }
