@@ -353,8 +353,8 @@
             "active": true,
             "symbol": "BTCUSDT",
             "direction": "LONG",
-            "position_type": "LIMIT",
-            "filled": false,
+            "position_type": "MARKET",
+            "filled": true,
             "entry_price": 49923.15,
             "sl": 49311.30502495589,
             "tp1": 50840.91746256617,
@@ -383,5 +383,5 @@
             "active": false
         }
     },
-    "last_heartbeat_time": 1798677724.7302322
+    "last_heartbeat_time": 1798678687.368326
 }
