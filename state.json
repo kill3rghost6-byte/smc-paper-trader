@@ -1,5 +1,5 @@
 {
-    "balance": 64043116.282384366,
+    "balance": 60840960.468265146,
     "start_time": "2026-06-27T00:00:00",
     "history_ids": [
         "BTCUSDT_1783206000.0",
@@ -349,7 +349,8 @@
         "BTCUSDT_1798495200.0",
         "BTCUSDT_1798735444.801812",
         "BTCUSDT_1798731000.0",
-        "BTCUSDT_1798803736.8484907"
+        "BTCUSDT_1798803736.8484907",
+        "BTCUSDT_1798768800.0"
     ],
     "positions": {
         "BTCUSDT": {
@@ -374,5 +375,5 @@
             "active": false
         }
     },
-    "last_heartbeat_time": 1798803741.668849
+    "last_heartbeat_time": 1798804704.2906468
 }
